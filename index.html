@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ILC vs Invoice Analyzer</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <!-- SheetJS — Excel parsing (offline) -->
+    <script src="src/xlsx.full.min.js"></script>
+
+    <!-- React + ReactDOM UMD production builds (offline) -->
+    <script src="src/react.min.js"></script>
+    <script src="src/react-dom.min.js"></script>
+
+    <!-- Main application -->
+    <script src="src/app.js"></script>
+
+    <!-- Bootstrap -->
+    <script>
+      const container = document.getElementById('root');
+      const root = ReactDOM.createRoot(container);
+      root.render(React.createElement(App));
+    </script>
+  </body>
+</html>
