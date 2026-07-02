@@ -1,4 +1,5 @@
 <<<<<<< HEAD
+<<<<<<< HEAD
 # ILC-Vs-Invoice
 This helps to find out the data mismatch betweek ILC and Invoice data
 =======
@@ -88,3 +89,7 @@ ilc-invoice-app/
 ## No Internet Required
 All dependencies are bundled locally — no CDN, no npm install needed.
 >>>>>>> 388a132 (Initial commit - ILC vs Invoice project)
+=======
+# ILC-Vs-Invoice
+To Find discrepancies
+>>>>>>> a05b8e2a81211eddc5576b773bf61c9657335b0c
